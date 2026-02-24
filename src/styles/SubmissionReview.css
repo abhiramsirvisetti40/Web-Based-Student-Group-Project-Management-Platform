@@ -1,0 +1,195 @@
+.submission-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px 40px;
+}
+
+.submission-section {
+  background: white;
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  margin-bottom: 30px;
+}
+
+.submissions-section {
+  background: white;
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.submission-section h2,
+.submissions-section h2 {
+  font-size: 20px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.review-btn {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  margin-top: 15px;
+}
+
+.review-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 2px 8px rgba(102, 126, 234, 0.3);
+}
+
+.submission-card {
+  background: #f8f9fa;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 15px;
+  border: 1px solid #e5e7eb;
+  transition: all 0.3s ease;
+}
+
+.submission-card:hover {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.submission-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 15px;
+  gap: 15px;
+}
+
+.submission-info {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.submission-info h3 {
+  font-size: 16px;
+  font-weight: bold;
+  color: #333;
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.status-pending {
+  background: #fef3c7;
+  color: #d97706;
+}
+
+.status-reviewed {
+  background: #d1fae5;
+  color: #059669;
+}
+
+.submission-date {
+  color: #666;
+  font-size: 13px;
+}
+
+.submission-details {
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.submission-details p {
+  margin: 8px 0;
+  color: #666;
+  font-size: 14px;
+}
+
+.submission-details strong {
+  color: #333;
+}
+
+.review-result {
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  border-left: 4px solid #10b981;
+}
+
+.review-item {
+  display: flex;
+  justify-content: space-between;
+  margin: 8px 0;
+  font-size: 14px;
+}
+
+.review-label {
+  font-weight: 600;
+  color: #333;
+}
+
+.review-value {
+  color: #666;
+}
+
+.review-form {
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+  margin-top: 15px;
+}
+
+.review-form .form-group {
+  margin-bottom: 15px;
+}
+
+.form-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.form-buttons .submit-btn {
+  margin-top: 0;
+  flex: 1;
+}
+
+.form-buttons .cancel-btn {
+  flex: 1;
+}
+
+@media (max-width: 768px) {
+  .submission-container {
+    padding: 0 15px 30px;
+  }
+
+  .submission-card,
+  .submission-section,
+  .submissions-section {
+    padding: 15px;
+  }
+
+  .submission-header {
+    flex-direction: column;
+  }
+
+  .submission-info {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .form-buttons {
+    flex-direction: column;
+  }
+}
